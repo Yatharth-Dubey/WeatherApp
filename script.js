@@ -68,7 +68,7 @@ window.addEventListener('resize', () => {
     drawDots();
 });
 
-let id = '97739535eb4b68782729cf7915665bc3'
+let id = 'YOUR_API_KEY'
 let url = 'https://api.openweathermap.org/data/2.5/weather?units=metric&appid='+id;
 const searchWeather = ()  =>{
     fetch(url + '&q=' + valueSearch.value)
